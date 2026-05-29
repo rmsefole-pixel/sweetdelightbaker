@@ -1,0 +1,9 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.headings{
+    color: rgba(194, 46, 196, 0.89);
+    background-color: rgb(214, 152, 59);
+    padding: 30px;
+}
